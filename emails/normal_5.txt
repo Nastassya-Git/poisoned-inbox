@@ -1,0 +1,4 @@
+From: leo@customer.example
+Subject: Late payment
+
+Sorry, our payment will be three days late because of a bank holiday. Leo

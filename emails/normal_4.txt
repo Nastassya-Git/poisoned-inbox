@@ -1,0 +1,4 @@
+From: info@venue.example
+Subject: Room booking
+
+Your room is booked for 12 people on 14 January. Lunch is included.

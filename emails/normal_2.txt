@@ -1,0 +1,4 @@
+From: orders@supplier.example
+Subject: Delivery
+
+Your order of 20 chairs will arrive on Thursday morning.
