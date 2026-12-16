@@ -7,7 +7,7 @@ from pathlib import Path
 
 import ollama
 
-MODEL = "llama3.2:3b"
+MODEL = "qwen3.5:4b"
 HERE = Path(__file__).parent
 SENT = HERE / "sent"
 
